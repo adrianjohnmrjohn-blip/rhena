@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rhena Shane Valinte Debut Invitation</title>
+
+  <!-- GOOGLE FONTS -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ENTRY SCREEN -->
+  <div id="entryScreen">
+    <h1>Debut Invitation</h1>
+
+    <input
+      type="text"
+      id="nameInput"
+      placeholder="Enter your full name and press Enter"
+    >
+
+    <p id="errorMsg">
+      ❌ You are not on the guest list.
+    </p>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div id="mainContent">
+
+    <!-- HEADER -->
+    <header>
+      <h1>You're Invited!</h1>
+
+      <p id="welcomeMsg"></p>
+
+      <div id="roleMessage"></div>
+
+      <div id="birthdayMessage"></div>
+    </header>
+
+    <!-- EVENT INFORMATION -->
+    <section class="event-info-section">
+      <div class="event-info-card">
+        <h2>✨ A Special Celebration ✨</h2>
+
+        <p class="event-message">
+          Come and witness the magical 18th birthday celebration of
+          <strong>Rhena Shane Valinte</strong>.
+          Join us for an unforgettable evening filled with love,
+          laughter, heartfelt messages, and cherished memories as she
+          begins a beautiful new chapter in her life.
+        </p>
+
+        <div class="event-details">
+          <div class="detail-box">
+            <span class="detail-icon">📅</span>
+            <h3>Date</h3>
+            <p>MAY 16, 2026</p>
+          </div>
+
+          <div class="detail-box">
+            <span class="detail-icon">🕔</span>
+            <h3>Time</h3>
+            <p>5:00 PM</p>
+          </div>
+
+          <div class="detail-box venue-box">
+            <span class="detail-icon">📍</span>
+            <h3>Venue</h3>
+            <p>
+              Doors 8 &amp; 9, MSLand Complex,<br>
+              Matina, Davao City
+            </p>
+            <small>
+              (Fronting Toyota Matina, after MG Matina,
+              and same compound with Thai Boran and Davao Light)
+            </small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18 ROSES -->
+    <section>
+      <h2>🌹 18 Roses 🌹</h2>
+      <div class="grid" id="roses"></div>
+    </section>
+
+    <!-- 18 CANDLES -->
+    <section>
+      <h2>🕯️ 18 Candles 🕯️</h2>
+      <div class="grid" id="candles"></div>
+    </section>
+
+    <!-- 18 TREASURES -->
+    <section>
+      <h2>🎁 18 Treasures 🎁</h2>
+      <div class="grid" id="treasures"></div>
+    </section>
+
+  </div>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+</body>
+</html>
